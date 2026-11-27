@@ -1,0 +1,13 @@
+
+# Python virtual environment
+caption-eval/
+
+# SLE cloned repository
+sle_repo/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
